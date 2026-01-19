@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thiệp Kỷ Yếu</title>
+</head>
+
+<body style="margin:0; background:#000; font-family:Arial;">
+
+<!-- NHẠC -->
+<audio id="music" loop>
+    <source src="tambietnhe.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TRANG ĐẦU BẬT NHẠC -->
+<div id="start"
+     style="
+     position:fixed;
+     inset:0;
+     background:#fdecef;
+     display:flex;
+     justify-content:center;
+     align-items:center;
+     font-size:22px;
+     color:#c97c8a;
+     cursor:pointer;
+     z-index:10;
+">
+    CHẠM ĐỂ MỞ THIỆP
+</div>
+
+<!-- THIỆP DÀI -->
+<div id="content" style="display:none; text-align:center;">
+
+    <img src="anh1.jpg" style="width:100%; max-width:420px; display:block; margin:auto;">
+    <img src="anh2.jpg" style="width:100%; max-width:420px; display:block; margin:auto;">
+    <img src="anh3.jpg" style="width:100%; max-width:420px; display:block; margin:auto;">
+
+</div>
+
+<script>
+document.getElementById("start").onclick = function () {
+    document.getElementById("music").play();
+    this.style.display = "none";
+    document.getElementById("content").style.display = "block";
+};
+</script>
+
+</body>
+</html>
